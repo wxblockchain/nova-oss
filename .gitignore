@@ -1,0 +1,55 @@
+# 二进制文件
+build/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+.zed
+
+# 测试文件
+*.test
+*.out
+coverage.out
+coverage.html
+
+# Go工作区文件
+go.work
+
+# 依赖目录
+vendor/
+
+# 配置文件(敏感信息)
+config/local.yaml
+config/production.yaml
+*.local.yaml
+
+# 日志文件
+*.log
+logs/
+
+# 临时文件
+.tmp/
+tmp/
+
+# IDE文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 个人文件
+bin/
+documentation
+CLAUDE.md
+test
+
+# 操作系统文件
+.DS_Store
+Thumbs.db
+
+# 环境变量文件
+.env
+.env.local
+/.trunk/
