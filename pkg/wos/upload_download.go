@@ -10,9 +10,9 @@ import (
 	"strings"
 	"time"
 
-	"github.com/china-wanxiang-blockchain/nova-common/errcode"
-	"github.com/china-wanxiang-blockchain/nova-common/logger"
-	"github.com/china-wanxiang-blockchain/nova-common/model/resp"
+	"github.com/wxblockchain/nova-common/errcode"
+	"github.com/wxblockchain/nova-common/logger"
+	"github.com/wxblockchain/nova-common/model/resp"
 	"github.com/gin-gonic/gin"
 )
 

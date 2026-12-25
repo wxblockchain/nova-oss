@@ -14,7 +14,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/china-wanxiang-blockchain/nova-common/logger"
+	"github.com/wxblockchain/nova-common/logger"
 )
 
 type (

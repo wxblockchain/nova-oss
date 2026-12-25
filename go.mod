@@ -1,13 +1,13 @@
-module github.com/china-wanxiang-blockchain/nova-oss
+module github.com/wxblockchain/nova-oss
 
 go 1.24.5
 
 require (
 	github.com/aliyun/aliyun-oss-go-sdk v3.0.2+incompatible
-	github.com/china-wanxiang-blockchain/nova-common v0.4.0
 	github.com/gin-gonic/gin v1.11.0
 	github.com/google/uuid v1.6.0
 	github.com/minio/minio-go/v7 v7.0.97
+	github.com/wxblockchain/nova-common v0.6.1
 )
 
 require (

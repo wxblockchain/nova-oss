@@ -1,7 +1,7 @@
 package wos
 
 import (
-	"github.com/china-wanxiang-blockchain/nova-common/logger"
+	"github.com/wxblockchain/nova-common/logger"
 	"sync"
 )
 
